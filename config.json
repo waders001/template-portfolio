@@ -1,0 +1,37 @@
+{
+  "personal": {
+    "name": "Alex Morgan",
+    "email": "alex@example.com",
+    "title": "Frontend Developer",
+    "bio": "I build responsive web applications with modern technologies.",
+    "yearsExperience": "5+",
+    "location": "San Francisco, CA"
+  },
+  "social": {
+    "github": "alexmorgan",
+    "linkedin": "alexmorgan",
+    "twitter": "alexmorgan",
+    "devto": "alexmorgan"
+  },
+  "skills": [
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Node.js",
+    "Python"
+  ],
+  "projects": [
+    {
+      "title": "Weather App",
+      "description": "Real-time weather app using OpenWeather API",
+      "tech": ["JavaScript", "API"],
+      "featured": true
+    },
+    {
+      "title": "TaskFlow",
+      "description": "Productivity app with drag-and-drop",
+      "tech": ["React", "Redux"],
+      "featured": true
+    }
+  ]
+}

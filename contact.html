@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | {{YOUR_NAME}} - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        
+        .contact-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .contact-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-header p {
+            color: #6b7280;
+        }
+        
+        body.dark-mode .contact-header p {
+            color: #94a3b8;
+        }
+        
+        .contact-card {
+            margin-bottom: 1.5rem;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+        
+        .social-icon {
+            font-size: 2rem;
+            color: #4b5563;
+            transition: color 0.2s, transform 0.2s;
+            cursor: pointer;
+        }
+        
+        .social-icon:hover {
+            color: #3b82f6;
+            transform: translateY(-3px);
+        }
+        
+        body.dark-mode .social-icon {
+            color: #94a3b8;
+        }
+        
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: 1rem;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            font-family: inherit;
+            transition: border-color 0.2s;
+            background: white;
+        }
+        
+        body.dark-mode .contact-form input,
+        body.dark-mode .contact-form textarea {
+            background: #1e293b;
+            border-color: #334155;
+            color: white;
+        }
+        
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #3b82f6;
+        }
+        
+        @media (max-width: 768px) {
+            .social-icons {
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-header">
+                    <h1>Get In Touch</h1>
+                    <p>I'd love to hear from you</p>
+                </div>
+                
+                <div class="contact-card card" style="text-align: center;">
+                    <i class="fas fa-envelope" style="font-size: 3rem; color: #3b82f6; margin-bottom: 1rem;"></i>
+                    <h3>Email Me</h3>
+                    <p style="margin: 1rem 0; color: #6b7280;">{{YOUR_EMAIL}}</p>
+                    <button class="btn" onclick="copyEmail('{{YOUR_EMAIL}}')">Copy Email</button>
+                </div>
+
+                <div class="contact-card card" style="text-align: center;">
+                    <h3>Find Me Online</h3>
+                    <div class="social-icons">
+                        <i class="fab fa-github social-icon" onclick="showToast('GitHub: {{YOUR_GITHUB}}')"></i>
+                        <i class="fab fa-linkedin social-icon" onclick="showToast('LinkedIn: {{YOUR_LINKEDIN}}')"></i>
+                        <i class="fab fa-twitter social-icon" onclick="showToast('Twitter: {{YOUR_TWITTER}}')"></i>
+                    </div>
+                </div>
+
+                <div class="contact-card card">
+                    <h3 style="margin-bottom: 1rem;">Send a Message</h3>
+                    <form class="contact-form" onsubmit="handleContactForm(event)">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn" style="width: 100%;">Send Message →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | {{YOUR_NAME}} - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .projects-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .projects-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .projects-header p {
+            color: #6b7280;
+        }
+        
+        body.dark-mode .projects-header p {
+            color: #94a3b8;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .project-tag {
+            display: inline-block;
+            background: #e0e7ff;
+            color: #3b82f6;
+            font-size: 0.8rem;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            margin-top: 1rem;
+            align-self: flex-start;
+        }
+        
+        body.dark-mode .project-tag {
+            background: #1e293b;
+            color: #60a5fa;
+        }
+        
+        .card i {
+            font-size: 2rem;
+            color: #3b82f6;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <div class="container">
+            <section style="padding: 3rem 0;">
+                <div class="projects-header">
+                    <h1>All Projects</h1>
+                    <p>Here's what I've been working on</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- PROJECT CARD TEMPLATE - Copy this block for each project -->
+                    <div class="card" onclick="showProjectDetails('{{PROJECT_TITLE}}', '{{PROJECT_DESCRIPTION}}', '{{PROJECT_TECH}}')">
+                        <i class="fas fa-code"></i>
+                        <h3>{{PROJECT_TITLE}}</h3>
+                        <p>{{PROJECT_DESCRIPTION}}</p>
+                        <span class="project-tag">{{PROJECT_TECH}}</span>
+                    </div>
+                    <!-- END PROJECT CARD TEMPLATE -->
+                    
+                    <!-- Example projects (replace with your own) -->
+                    <div class="card" onclick="showProjectDetails('Project 1', 'Description of your first project', 'Tech Stack')">
+                        <i class="fas fa-cloud-sun"></i>
+                        <h3>Your Project 1</h3>
+                        <p>Describe what this project does.</p>
+                        <span class="project-tag">Your Tech</span>
+                    </div>
+
+                    <div class="card" onclick="showProjectDetails('Project 2', 'Description of your second project', 'Tech Stack')">
+                        <i class="fas fa-tasks"></i>
+                        <h3>Your Project 2</h3>
+                        <p>Describe what this project does.</p>
+                        <span class="project-tag">Your Tech</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
